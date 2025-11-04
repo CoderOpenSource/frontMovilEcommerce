@@ -1,0 +1,1 @@
+ C:\\Users\\samue\\Downloads\\sistema_creditos\\sistema_creditos_app\\.dart_tool\\flutter_build\\f0aa0c41734de88bbe70b4130b9a6225\\native_assets.json: 
